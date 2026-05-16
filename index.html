@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 2 - Videojuegos</title> 
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    
+    <header>
+        <h1 class="titulo-principal">Página genérica sobre videojuegos</h1>
+        <p class="descripcion-texto">Esta página se centra en recopilar nombres de videojuegos</p>
+<div class="buscador-container">
+            <input type="text" placeholder="Buscar artículo..." class="input-busqueda">
+            <button class="boton-busqueda">🔍</button>
+        </div>
+
+<nav class="menu-navegacion">
+    <a href="#Isaac">Isaac</a>
+    <a href="#Hades">Hades</a> 
+    <a href="#Hades2">Hades 2</a>
+    <a href="#Rogue">Rogue</a>
+    <a href="#Hollow-knight">Hollow Knight</a>
+    <a href="#Hollow_Knight:Silksong">Hollow Knight:Silksong</a>
+    <a href="#Blasphemous">Blasphemous</a>
+    <a href="#blasphemous-2">Blasphemous 2</a>
+</nav>
+        <nav class="menu-navegacion">
+    <a href="contacto.html">Contacto</a>
+</nav>
+    </header>
+    <main>
+<section class="seccion-carrusel-steam">
+    <h2>Destacados y recomendados</h2>
+    <div class="carrusel-contenedor-principal">
+        <button class="flecha-carrusel anterior" onclick="desplazarCarrusel(-1)">&#10094;</button>
+
+        <div class="carrusel-track" id="track">
+            
+            <div class="carrusel-item">
+                <a href="https://store.steampowered.com/app/774361/Blasphemous/" target="_blank" class="enlace-img-steam">
+                    <img src="./Imagenes/Blasphemous_(video_game).jpg" alt="Blasphemous">
+                </a>
+                <div class="carrusel-info">
+                    <h3>Blasphemous</h3>
+                    <iframe src="https://www.youtube.com/embed/509TKFWrLNQ?mute=1" title="Blasphemous Trailer"></iframe>
+                </div>
+            </div>
+
+            <div class="carrusel-item">
+                <a href="https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/" target="_blank" class="enlace-img-steam">
+                    <img src="./Imagenes/Silksong.jpg" alt="Silksong">
+                </a>
+                <div class="carrusel-info">
+                    <h3>Hollow Knight: Silksong</h3>
+                    <iframe src="https://www.youtube.com/embed/6XGeJwsUP9c?mute=1" title="Silksong Trailer"></iframe>
+                </div>
+            </div>
+
+            <div class="carrusel-item">
+                <a href="https://store.steampowered.com/app/1145360/Hades/" target="_blank" class="enlace-img-steam">
+                    <img src="./Imagenes/Hades_cover_art.jpg" alt="Hades">
+                </a>
+                <div class="carrusel-info">
+                    <h3>Hades</h3>
+                    <iframe src="https://www.youtube.com/embed/91t0ha9x0AE?mute=1" title="Hades Trailer"></iframe>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="flecha-carrusel siguiente" onclick="desplazarCarrusel(1)">&#10095;</button>
+    </div>
+</section>
+        <section>
+            <h2>Videojuegos Roguelike</h2>
+            <p class="descripcion-texto">Recopilación de videojuegos aleatorios y con permamuerte.</p>
+        <div class="contenedor-flex">
+            <div class="Card-juego" id="Isaac"> 
+                <h3>The Binding of Isaac</h3> 
+                <p class="descripcion-texto">The Binding of Isaac es un videojuego roguelike de acción y aventura diseñado por los desarrolladores independientes Edmund McMillen y Florian Himsl. Fue lanzado en 2011.</p>
+                <img src="Imagenes/TheBindingofIsaacCover.webp" alt="The Binding of Isaac">
+                <iframe src="https://www.youtube.com/embed/A_C90i1jVzY" title="The Binding of Isaac Trailer" frameborder="0" allowfullscreen></iframe>
+                <a class="enlace-steam" href="https://store.steampowered.com/app/113200/The_Binding_of_Isaac/?l=spanish" target="_blank">Página Steam</a>
+            </div> 
+
+            <div class="Card-juego" id="Hades"> 
+                <h3>Hades</h3>
+                <p class="descripcion-texto">Hades es un juego roguelike de exploración de mazmorras que combina los mejores aspectos de los aclamados títulos anteriores de Supergiant, como la acción rápida de Bastion.</p>
+                <img src="Imagenes/Hades_cover_art.jpg" alt="Hades">
+                <iframe src="https://www.youtube.com/embed/91t0ha9x0AE" title="Hades Trailer" frameborder="0" allowfullscreen></iframe>
+                <a class="enlace-steam" href="https://store.steampowered.com/app/1145360/Hades/" target="_blank">Página Steam</a>
+            </div>
+
+            <div class="Card-juego" id="Hades2"> 
+                <h3>Hades 2</h3>
+                <p class="descripcion-texto">Como secuela del aclamado Hades, el juego sigue a Melinoë, la princesa del Inframundo y hermana de Zagreus, quien busca vengar a su familia secuestrada por Cronos, el Titán del Tiempo.</p>
+                <img src="Imagenes/hades_2-5774607.webp" alt="Hades">
+                <iframe src="https://www.youtube.com/embed/txQKYcbIAHU" title="Hades 2 Trailer" frameborder="0" allowfullscreen></iframe>
+                <a class="enlace-steam" href="https://store.steampowered.com/app/1145350/Hades_II/" target="_blank">Página Steam</a>
+            </div>
+
+            <div class="Card-juego" id="Rogue"> 
+                <h3>Rogue</h3>
+                <p class="descripcion-texto">Rogue era un juego de 1980 que tenía mazmorras generadas aleatoriamente para pelear, y tenías permamuerte cada vez que morías, obligándote a empezar de nuevo.</p>
+                <img src="Imagenes/Rogue_cover.jpg" alt="Rogue">
+                <iframe src="https://www.youtube.com/embed/MgY9tVxCqYk" title="Rogue Trailer" frameborder="0" allowfullscreen></iframe>
+                <a class="enlace-steam" href="https://store.steampowered.com/app/1443430/Rogue/?l=spanish" target="_blank">Página Steam</a>
+            </div>
+        </div>
+        </section>
+
+        <section>
+            <h2>Juegos Metroidvania</h2>
+        <div class="contenedor-flex">
+
+            <div class="Card-juego" id="Hollow_Knight">
+                <h3>Hollow Knight</h3>
+                <p class="descripcion-texto">Hollow Knight es un videojuego Metroidvania de 2017 desarrollado y publicado por el estudio independiente australiano Team Cherry. El jugador controla a un guerrero insectoide.</p>
+                <img src="Imagenes/Hollow_Knight_2026_cover_art.jpg" alt="Hollow Knight">
+                <iframe src="https://www.youtube.com/embed/UAO2urG23S4" title="Hollow Knight Trailer" frameborder="0" allowfullscreen></iframe>
+                <a class="enlace-steam" href="https://store.steampowered.com/app/367520/Hollow_Knight/" target="_blank">Página Steam</a>
+            </div> 
+
+            <div class="Card-juego" id="Hollow_Knight:Silksong"> 
+                <h3>Hollow Knight:Silksong</h3>
+                <p class="descripcion-texto">Hollow Knight: Silksong es la épica secuela del premiado videojuego de acción y aventura Hollow Knight. Viaja a tierras totalmente nuevas y descubre nuevos poderes.</p>
+                <img src="Imagenes/Silksong.jpg" alt="Silksong">
+                <iframe src="https://www.youtube.com/embed/6XGeJwsUP9c" title="Silksong Trailer" frameborder="0" allowfullscreen></iframe>
+                <a class="enlace-steam" href="https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/" target="_blank">Página Steam</a>
+            </div> 
+
+            <div class="Card-juego" id="Blasphemous"> 
+                <h3>Blasphemous</h3>
+                <p class="descripcion-texto">Blasphemous es un juego de acción y plataformas muy difícil que combina el ritmo rápido y el combate de un hack-n-slash con una narrativa profunda y evocadora.</p>
+                <img src="Imagenes/Blasphemous_(video_game).jpg" alt="Blasphemous">
+                <iframe src="https://www.youtube.com/embed/509TKFWrLNQ" title="Blasphemous Trailer" frameborder="0" allowfullscreen></iframe>
+                <a class="enlace-steam" href="https://store.steampowered.com/app/774361/Blasphemous/" target="_blank">Página Steam</a>
+            </div> 
+
+            <div class="Card-juego" id="Blasphemous_2">
+                <h3>Blasphemous 2</h3>
+                <p class="descripcion-texto">Blasphemous 2 es la aclamada segunda entrega de esta brutal saga de juegos metroidvania de desplazamiento lateral. El Penitente debe proseguir con su interminable lucha.</p>
+                <img src="Imagenes/Diseno-sin-titulo-90.png" alt="Blasphemous 2">
+                <iframe src="https://www.youtube.com/embed/AKek7_cx7yo" title="Blasphemous 2 Trailer" frameborder="0" allowfullscreen></iframe>
+                <a class="enlace-steam" href="https://store.steampowered.com/app/2114740/Blasphemous_2/" target="_blank">Página Steam</a>
+            </div> 
+        </div>
+    </main>
+
+    <footer>
+        <h3>Todos los derechos reservados</h3>
+    </footer>
+<script>
+    const buscador = document.querySelector('.input-busqueda');
+    const secciones = document.querySelectorAll('main section');
+
+    buscador.addEventListener('input', () => {
+        const textoBusqueda = buscador.value.toLowerCase();
+
+        secciones.forEach(seccion => {
+            const tarjetasDeSeccion = seccion.querySelectorAll('.Card-juego');
+            let tieneCoincidenciasEnSeccion = false;
+
+            tarjetasDeSeccion.forEach(tarjeta => {
+                const titulo = tarjeta.querySelector('h3').textContent.toLowerCase();
+
+                if (titulo.includes(textoBusqueda)) {
+                    tarjeta.style.display = "flex"; 
+                    tieneCoincidenciasEnSeccion = true; 
+                } else {
+                    tarjeta.style.display = "none"; 
+                }
+            });
+
+
+            if (tieneCoincidenciasEnSeccion || textoBusqueda === "") {
+                seccion.style.display = "block";
+            } else {
+                seccion.style.display = "none";
+            }
+        });
+    });
+
+    let indiceActual = 0;
+    function desplazarCarrusel(direccion) {
+        const track = document.getElementById('track');
+        const items = document.querySelectorAll('.carrusel-item');
+        if(!track || items.length === 0) return;
+        
+        indiceActual += direccion;
+        if (indiceActual >= items.length) indiceActual = 0;
+        if (indiceActual < 0) indiceActual = items.length - 1;
+
+        const desplazamiento = indiceActual * -100;
+        track.style.transform = `translateX(${desplazamiento}%)`;
+    }
+</script>
+</body>
+</html>
